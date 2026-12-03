@@ -3,7 +3,7 @@ module github.com/senzing-garage/go-sdk-abstract-factory
 go 1.27.1
 
 require (
-	github.com/senzing-garage/go-helpers v0.7.0
+	github.com/senzing-garage/go-helpers v0.8.0
 	github.com/senzing-garage/go-logging v1.6.0
 	github.com/senzing-garage/sz-sdk-go v0.16.0
 	github.com/senzing-garage/sz-sdk-go-core v0.10.0
@@ -17,8 +17,8 @@ require (
 	github.com/senzing-garage/go-messaging v1.6.0 // indirect
 	github.com/senzing-garage/go-observing v0.4.0 // indirect
 	github.com/senzing-garage/sz-sdk-proto v0.10.0 // indirect
-	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/exp v0.0.0-20261007192929-f45ad48fbe92 // indirect
+	go.yaml.in/yaml/v3 v3.0.6 // indirect
+	golang.org/x/exp v0.0.0-20261109185158-a52e3aef5920 // indirect
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
